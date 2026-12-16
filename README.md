@@ -2,7 +2,7 @@
 
 Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one command.
 
-<!-- Images go in docs/images/ and are added here before the release. -->
+<!-- Screenshots go in docs/images/. -->
 
 **[Download on Modrinth](https://modrinth.com/plugin/citizensscale)** · [Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com)
 
@@ -58,6 +58,10 @@ mvn package
 ```
 
 The jar is in `target/`. Releases are only published on [Modrinth](https://modrinth.com/plugin/citizensscale).
+
+<p align="center">
+  <a href="https://discord.derthworks.com"><img src="docs/images/discord.webp" width="560" alt="Join our Discord" /></a>
+</p>
 
 ## License
 
