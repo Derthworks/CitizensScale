@@ -11,8 +11,6 @@
 
 ## Why CitizensScale
 
-![Folia ready](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/folia.webp)
-
 - **Folia ready.** One jar for Folia, Paper, Spigot and Purpur.
 - **Minecraft 1.20.5 to 26.4.** It checks what your server can do instead of reading the version name, so new Minecraft versions do not turn it off.
 - **The full size range:** from 0.0625 (1/16) to 16 times bigger.
@@ -52,6 +50,6 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 
 [![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord.webp)](https://discord.derthworks.com)
 
-[![Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/discord-plural.png)](https://discord.derthworks.com) [![Docs](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/website.png)](https://derthworks.com/plugins/citizensscale/) [![Source on GitHub](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png)](https://github.com/Derthworks/CitizensScale)
+[![Docs](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/website.png)](https://derthworks.com/plugins/citizensscale/) [![Source on GitHub](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png)](https://github.com/Derthworks/CitizensScale)
 
 Made by [Derthworks](https://derthworks.com). Free and open source under MIT.

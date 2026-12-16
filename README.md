@@ -8,7 +8,6 @@ Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one c
 
 <p align="center">
   <a href="https://modrinth.com/plugin/citizensscale"><img src="docs/images/badges/modrinth.png" height="56" alt="Download on Modrinth" /></a>
-  <a href="https://discord.derthworks.com"><img src="docs/images/badges/discord-plural.png" height="56" alt="Discord" /></a>
   <a href="https://derthworks.com/plugins/citizensscale/"><img src="docs/images/badges/website.png" height="56" alt="Docs" /></a>
 </p>
 
