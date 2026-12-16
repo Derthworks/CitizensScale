@@ -52,7 +52,7 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 
 <p align="center">
 <a href="https://derthworks.com/plugins/citizensscale/"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/docs.png" alt="Docs" /></a>&nbsp;&nbsp;
-<a href="https://github.com/Derthworks/CitizensScale"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png" alt="Source on GitHub" /></a>
+<a href="https://github.com/Derthworks/CitizensScale"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github-wide.png" alt="Source on GitHub" /></a>
 </p>
 
 <p align="center">Made by <a href="https://derthworks.com">Derthworks</a>. Free and open source under MIT.</p>
