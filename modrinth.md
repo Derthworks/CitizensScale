@@ -55,4 +55,4 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 <a href="https://github.com/Derthworks/CitizensScale"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png" alt="Source on GitHub" /></a>
 </p>
 
-Made by [Derthworks](https://derthworks.com). Free and open source under MIT.
+<p align="center">Made by <a href="https://derthworks.com">Derthworks</a>. Free and open source under MIT.</p>
