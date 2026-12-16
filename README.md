@@ -1,0 +1,64 @@
+# CitizensScale
+
+Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one command.
+
+<!-- Images go in docs/images/ and are added here before the release. -->
+
+**[Download on Modrinth](https://modrinth.com/plugin/citizensscale)** · [Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com)
+
+## Features
+
+- Any size from `0.0625` (1/16) to `16` times bigger, the full range Minecraft allows.
+- **Folia support** in the same jar. Also Paper, Spigot and Purpur.
+- **Minecraft 1.20.5 to 26.4.** The plugin checks what the server can do, not its version name, so new versions do not break it.
+- Sizes are saved and come back after a restart.
+- Works on the selected NPC or by id, also from the console and command blocks.
+- Tells staff on join when a new version is out. It never downloads anything by itself.
+- English and Turkish included, every message can be changed.
+
+## Quick start
+
+```
+/npc select
+/npcscale 2
+```
+
+| Command | What it does |
+| --- | --- |
+| `/npcscale <size> [id]` | Set the size |
+| `/npcscale reset [id]` | Back to normal size |
+| `/npcscale info [id]` | Show the saved size |
+| `/npcscale reload` | Reload settings and messages |
+
+| Permission | Default | Allows |
+| --- | --- | --- |
+| `citizensscale.use` | op | `/npcscale` |
+| `citizensscale.reload` | op | `/npcscale reload` |
+| `citizensscale.update` | op | Update message on join |
+
+Settings, languages and troubleshooting: [derthworks.com/plugins/citizensscale](https://derthworks.com/plugins/citizensscale/)
+
+## Requirements
+
+- Minecraft 1.20.5 to 26.4, Java 21 or newer
+- Paper, Spigot, Purpur or Folia
+- Citizens 2.0 or newer
+
+## Data and privacy
+
+- Update check: asks `api.modrinth.com` for new versions at start and every 6 hours. Turn off with `update-checker: false`.
+- [bStats](https://bstats.org/): anonymous usage numbers. Turn off with `metrics: false`.
+
+## Building
+
+Java 21 and Maven:
+
+```
+mvn package
+```
+
+The jar is in `target/`. Releases are only published on [Modrinth](https://modrinth.com/plugin/citizensscale).
+
+## License
+
+[MIT](LICENSE). Made by [Derthworks](https://derthworks.com).

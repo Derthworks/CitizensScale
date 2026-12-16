@@ -1,0 +1,26 @@
+name: CitizensScale
+version: '${project.version}'
+main: io.github.derthworks.citizensscale.CitizensScale
+api-version: '1.20'
+folia-supported: true
+depend: [Citizens]
+description: Resize Citizens NPCs, from tiny to giant.
+authors: [derthert]
+website: https://derthworks.com/plugins/citizensscale/
+
+commands:
+  npcscale:
+    description: Resize a Citizens NPC
+    usage: /npcscale <size|reset|info|reload> [npc id]
+    permission: citizensscale.use
+
+permissions:
+  citizensscale.use:
+    description: Resize NPCs with /npcscale
+    default: op
+  citizensscale.reload:
+    description: Reload the config and language files
+    default: op
+  citizensscale.update:
+    description: See a message on join when a new version is out
+    default: op

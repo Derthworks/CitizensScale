@@ -1,0 +1,51 @@
+<!-- Modrinth project description. Paste into Modrinth > Settings > Description. Images: real in-game screenshots only (Modrinth rule 6.2). -->
+
+**Resize any Citizens NPC, from tiny to giant, with one command.**
+
+```
+/npc select
+/npcscale 2
+```
+
+## Why CitizensScale
+
+- **Folia ready.** One jar for Folia, Paper, Spigot and Purpur.
+- **Minecraft 1.20.5 to 26.4.** It checks what your server can do instead of reading the version name, so new Minecraft versions do not turn it off.
+- **The full size range:** from 0.0625 (1/16) to 16 times bigger.
+- **Saved:** sizes come back after a restart and are cleaned up when you remove an NPC.
+- **Console friendly:** use an NPC id from the console or a command block.
+- **Update notices:** staff see the new version and a link when they join. Nothing is downloaded for you.
+- **Your language:** English and Turkish included, every message can be edited.
+
+## Ideas
+
+- A giant boss or statue at spawn
+- Tiny pets, fairies and children
+- Shopkeepers that stand out in a crowded market
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `/npcscale <size> [id]` | Set the size |
+| `/npcscale reset [id]` | Back to normal size |
+| `/npcscale info [id]` | Show the saved size |
+| `/npcscale reload` | Reload settings and messages |
+
+Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update` (all op by default).
+
+## Requirements
+
+- [Citizens](https://citizensnpcs.co/) 2.0 or newer
+- Java 21 or newer
+
+## Data
+
+- Checks `api.modrinth.com` for updates at start and every 6 hours (`update-checker: false` turns it off).
+- Sends anonymous usage numbers to [bStats](https://bstats.org/) (`metrics: false` turns it off).
+
+## Links
+
+[Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com) · [Source](https://github.com/Derthworks/CitizensScale)
+
+Made by [Derthworks](https://derthworks.com). Free and open source under MIT.

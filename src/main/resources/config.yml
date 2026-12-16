@@ -1,0 +1,12 @@
+# CitizensScale by Derthworks
+# Docs: https://derthworks.com/plugins/citizensscale/
+
+# Language file in plugins/CitizensScale/lang/. Included: en, tr.
+language: en
+
+# Tells staff with citizensscale.update when a new version is on Modrinth.
+# It only reads api.modrinth.com and never downloads anything. Install updates yourself.
+update-checker: true
+
+# Anonymous usage statistics through bStats (bstats.org). You can also turn it off for all plugins in plugins/bStats/config.yml.
+metrics: true
