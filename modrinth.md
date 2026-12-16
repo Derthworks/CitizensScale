@@ -51,7 +51,7 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 [![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord-modrinth.webp)](https://discord.derthworks.com)
 
 <p align="center">
-<a href="https://derthworks.com/plugins/citizensscale/"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/docs.png" alt="Docs" /></a>&nbsp;&nbsp;
+<a href="https://docs.derthworks.com/citizensscale/"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/docs.png" alt="Docs" /></a>&nbsp;&nbsp;
 <a href="https://github.com/Derthworks/CitizensScale"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github-wide.png" alt="Source on GitHub" /></a>
 </p>
 

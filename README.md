@@ -8,7 +8,7 @@ Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one c
 
 <p align="center">
   <a href="https://modrinth.com/plugin/citizensscale"><img src="docs/images/badges/modrinth.png" height="56" alt="Download on Modrinth" /></a>
-  <a href="https://derthworks.com/plugins/citizensscale/"><img src="docs/images/badges/docs.png" height="56" alt="Read the docs" /></a>
+  <a href="https://docs.derthworks.com/citizensscale/"><img src="docs/images/badges/docs.png" height="56" alt="Read the docs" /></a>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one c
 | `citizensscale.reload` | op | `/npcscale reload` |
 | `citizensscale.update` | op | Update message on join |
 
-Settings, languages and troubleshooting: [derthworks.com/plugins/citizensscale](https://derthworks.com/plugins/citizensscale/)
+Settings, languages and troubleshooting: [docs.derthworks.com/citizensscale](https://docs.derthworks.com/citizensscale/)
 
 ## Requirements
 
