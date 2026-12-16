@@ -13,8 +13,8 @@ import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class CitizensScale extends JavaPlugin implements Listener {
-    // bstats.org plugin id. 0 keeps metrics off until the plugin is registered there.
-    private static final int BSTATS_ID = 0;
+    // bstats.org plugin id: https://bstats.org/plugin/bukkit/CitizensScale/36087
+    private static final int BSTATS_ID = 36087;
 
     private Tasks tasks;
     private Messages messages;

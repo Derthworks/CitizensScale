@@ -4,7 +4,7 @@
 
     <groupId>io.github.derthworks</groupId>
     <artifactId>CitizensScale</artifactId>
-    <version>1.1.0</version>
+    <version>1.1.1</version>
     <name>CitizensScale</name>
     <description>Resize Citizens NPCs, from tiny to giant.</description>
     <url>https://derthworks.com/plugins/citizensscale/</url>

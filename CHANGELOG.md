@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- Anonymous usage numbers through [bStats](https://bstats.org/plugin/bukkit/CitizensScale/36087) are now on: server count, Minecraft version, server software, how many NPCs are resized and the language. Turn off with `metrics: false` in `config.yml` or in `plugins/bStats/config.yml`.
+
 ## 1.1.0
 
 - Works on Minecraft 1.20.5 to 26.4. Version 1.0.0 turned itself off on 26.1 and newer.
