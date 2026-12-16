@@ -50,6 +50,4 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 
 [![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord-modrinth.webp)](https://discord.derthworks.com)
 
-<p align="center"><a href="https://docs.derthworks.com/citizensscale/">Documentation</a> • <a href="https://github.com/Derthworks/CitizensScale">GitHub</a></p>
-
 <p align="center">Made by <a href="https://derthworks.com">Derthworks</a>. Free and open source under MIT.</p>
