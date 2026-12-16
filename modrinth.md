@@ -50,6 +50,9 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 
 [![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord-modrinth.webp)](https://discord.derthworks.com)
 
-[![Docs](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/website.png)](https://derthworks.com/plugins/citizensscale/) [![Source on GitHub](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png)](https://github.com/Derthworks/CitizensScale)
+<p align="center">
+<a href="https://derthworks.com/plugins/citizensscale/"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/docs.png" alt="Docs" /></a>&nbsp;&nbsp;
+<a href="https://github.com/Derthworks/CitizensScale"><img src="https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png" alt="Source on GitHub" /></a>
+</p>
 
 Made by [Derthworks](https://derthworks.com). Free and open source under MIT.
