@@ -23,6 +23,11 @@ public final class CitizensScale extends JavaPlugin implements Listener {
 
     @Override
     public void onEnable() {
+        if (!getServer().getPluginManager().isPluginEnabled("Citizens")) {
+            getLogger().severe("Citizens is not running, so CitizensScale turns itself off. Check the console above: your Citizens build may not support this Minecraft version.");
+            getServer().getPluginManager().disablePlugin(this);
+            return;
+        }
         Attribute attribute = Scales.findAttribute();
         if (attribute == null) {
             getLogger().severe("This server has no scale attribute. CitizensScale needs Minecraft 1.20.5 or newer.");
@@ -53,7 +58,7 @@ public final class CitizensScale extends JavaPlugin implements Listener {
             metrics.addCustomChart(new SimplePie("scaled_npcs", () -> bucket(scales.count())));
             metrics.addCustomChart(new SimplePie("language", () -> getConfig().getString("language", "en")));
         }
-        getLogger().info("Ready on " + (Tasks.folia() ? "Folia" : getServer().getName()) + " " + getServer().getBukkitVersion().split("-")[0] + ", " + scales.count() + " saved sizes.");
+        getLogger().info("Ready on " + (Tasks.folia() ? "Folia" : getServer().getName()) + " " + Versions.game(getServer().getBukkitVersion()) + ", " + scales.count() + " saved sizes.");
     }
 
     @Override
@@ -68,10 +73,9 @@ public final class CitizensScale extends JavaPlugin implements Listener {
         applyAll();
     }
 
+    // isSpawned() reads the entity, which Folia only allows on the entity's own region, so the check happens inside apply().
     private void applyAll() {
-        for (NPC npc : CitizensAPI.getNPCRegistry()) {
-            if (npc.isSpawned()) scales.apply(npc);
-        }
+        for (NPC npc : CitizensAPI.getNPCRegistry()) scales.apply(npc, 1);
     }
 
     private static String bucket(int count) {
@@ -83,8 +87,7 @@ public final class CitizensScale extends JavaPlugin implements Listener {
 
     @EventHandler
     public void onSpawn(NPCSpawnEvent event) {
-        NPC npc = event.getNPC();
-        tasks.global(() -> scales.apply(npc), 5);
+        scales.apply(event.getNPC(), 5);
     }
 
     @EventHandler

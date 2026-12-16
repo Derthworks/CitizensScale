@@ -36,7 +36,7 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 
 ## Requirements
 
-- [Citizens](https://citizensnpcs.co/) 2.0 or newer
+- [Citizens](https://citizensnpcs.co/), a build that supports your Minecraft version
 - Java 21 or newer
 
 ## Data

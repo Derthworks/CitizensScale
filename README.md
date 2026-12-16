@@ -42,7 +42,7 @@ Settings, languages and troubleshooting: [derthworks.com/plugins/citizensscale](
 
 - Minecraft 1.20.5 to 26.4, Java 21 or newer
 - Paper, Spigot, Purpur or Folia
-- Citizens 2.0 or newer
+- Citizens, a build that supports your Minecraft version
 
 ## Data and privacy
 

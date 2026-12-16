@@ -32,7 +32,7 @@ final class UpdateChecker {
 
     void check() {
         String current = plugin.getDescription().getVersion();
-        String game = Bukkit.getBukkitVersion().split("-")[0];
+        String game = Versions.game(Bukkit.getBukkitVersion());
         try {
             String filter = URLEncoder.encode("[\"" + game + "\"]", StandardCharsets.UTF_8);
             HttpRequest request = HttpRequest.newBuilder(URI.create("https://api.modrinth.com/v2/project/" + PROJECT + "/version?game_versions=" + filter))

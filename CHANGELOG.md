@@ -10,3 +10,4 @@
 - Sizes moved from `config.yml` to `scales.yml`. The move happens by itself on first start.
 - Sizes below 0.0625 are refused, Minecraft could not show them anyway.
 - Removing an NPC with `/npc remove` also removes its saved size.
+- If Citizens is not running, CitizensScale says so and turns itself off instead of throwing errors.

@@ -15,6 +15,13 @@ class VersionsTest {
     }
 
     @Test
+    void readsMinecraftVersionFromServer() {
+        assertEquals("1.21.4", Versions.game("1.21.4-R0.1-SNAPSHOT"));
+        assertEquals("26.4", Versions.game("26.4.build.71-alpha"));
+        assertEquals("1.20.6", Versions.game("1.20.6-R0.1-SNAPSHOT"));
+    }
+
+    @Test
     void ignoresPrefixAndSuffix() {
         assertEquals(0, Versions.compare("v1.2.0", "1.2.0"));
         assertEquals(0, Versions.compare("1.2.0-SNAPSHOT", "1.2"));

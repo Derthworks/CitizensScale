@@ -17,6 +17,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 
 // Saved sizes live in scales.yml, keyed by NPC id.
 final class Scales {
+    private static final boolean DEBUG = Boolean.getBoolean("citizensscale.debug");
     private final JavaPlugin plugin;
     private final Tasks tasks;
     private final Attribute attribute;
@@ -58,7 +59,7 @@ final class Scales {
             save();
             plugin.getConfig().set("npcs", null);
             plugin.saveConfig();
-            plugin.getLogger().info("Moved " + sizes.size() + " saved sizes from config.yml to scales.yml.");
+            plugin.getLogger().info("Saved sizes moved from config.yml to scales.yml: " + sizes.size());
         }
     }
 
@@ -84,7 +85,7 @@ final class Scales {
     void set(NPC npc, double size) {
         sizes.put(npc.getId(), size);
         save();
-        apply(npc);
+        apply(npc, 1);
     }
 
     void reset(NPC npc) {
@@ -98,10 +99,10 @@ final class Scales {
         if (sizes.remove(id) != null) save();
     }
 
-    void apply(NPC npc) {
+    void apply(NPC npc, long delayTicks) {
         Double size = sizes.get(npc.getId());
         Entity entity = npc.getEntity();
-        if (size != null && entity != null) tasks.entity(entity, () -> write(entity, size), 1);
+        if (size != null && entity != null) tasks.entity(entity, () -> write(entity, sizes.getOrDefault(npc.getId(), size)), delayTicks);
     }
 
     boolean living(NPC npc) {
@@ -111,6 +112,8 @@ final class Scales {
     private void write(Entity entity, Double size) {
         if (!(entity instanceof LivingEntity living)) return;
         AttributeInstance instance = living.getAttribute(attribute);
-        if (instance != null) instance.setBaseValue(size == null ? instance.getDefaultValue() : size);
+        if (instance == null) return;
+        instance.setBaseValue(size == null ? instance.getDefaultValue() : size);
+        if (DEBUG) plugin.getLogger().info("Debug: " + entity.getName() + " scale " + instance.getBaseValue() + " on " + Thread.currentThread().getName());
     }
 }

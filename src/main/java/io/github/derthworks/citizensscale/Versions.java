@@ -17,6 +17,12 @@ public final class Versions {
         return compare(candidate, current) > 0;
     }
 
+    // "1.21.4-R0.1-SNAPSHOT" and "26.4.build.71-alpha" both give the plain Minecraft version.
+    public static String game(String bukkitVersion) {
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("^\\d+(\\.\\d+)*").matcher(bukkitVersion);
+        return m.find() ? m.group() : bukkitVersion;
+    }
+
     private static String clean(String v) {
         return v.trim().replaceFirst("^[vV]", "").split("[-+ ]")[0];
     }
