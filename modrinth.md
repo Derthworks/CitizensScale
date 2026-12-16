@@ -1,7 +1,5 @@
 <!-- Modrinth project description. Paste into Modrinth > Settings > Description. Images load from the GitHub repo. -->
 
-![Derthworks, plugins that keep ticking](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/banner.webp)
-
 **Resize any Citizens NPC, from tiny to giant, with one command.**
 
 ```
