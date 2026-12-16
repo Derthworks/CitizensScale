@@ -1,4 +1,6 @@
-<!-- Modrinth project description. Paste into Modrinth > Settings > Description. Images: real in-game screenshots only (Modrinth rule 6.2). -->
+<!-- Modrinth project description. Paste into Modrinth > Settings > Description. Images load from the GitHub repo. -->
+
+![Derthworks, plugins that keep ticking](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/banner.webp)
 
 **Resize any Citizens NPC, from tiny to giant, with one command.**
 
@@ -45,6 +47,9 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 - Sends anonymous usage numbers to [bStats](https://bstats.org/) (`metrics: false` turns it off).
 
 ## Links
+
+[![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord.webp)](https://discord.derthworks.com)
+
 
 [Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com) · [Source](https://github.com/Derthworks/CitizensScale)
 

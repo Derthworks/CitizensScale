@@ -2,6 +2,8 @@
 
 Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one command.
 
+<p align="center"><img src="docs/images/banner.webp" width="720" alt="Derthworks, plugins that keep ticking" /></p>
+
 <!-- Screenshots go in docs/images/. -->
 
 **[Download on Modrinth](https://modrinth.com/plugin/citizensscale)** · [Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com)
