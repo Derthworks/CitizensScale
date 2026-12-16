@@ -2,6 +2,8 @@
 
 **Resize any Citizens NPC, from tiny to giant, with one command.**
 
+![Folia](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/folia.png) ![Paper](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/paper.png) ![Purpur](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/purpur.png) ![Spigot](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/spigot.png)
+
 ```
 /npc select
 /npcscale 2
@@ -50,7 +52,6 @@ Permissions: `citizensscale.use`, `citizensscale.reload`, `citizensscale.update`
 
 [![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord.webp)](https://discord.derthworks.com)
 
-
-[Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com) · [Source](https://github.com/Derthworks/CitizensScale)
+[![Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/discord-plural.png)](https://discord.derthworks.com) [![Docs](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/website.png)](https://derthworks.com/plugins/citizensscale/) [![Source on GitHub](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/github.png)](https://github.com/Derthworks/CitizensScale)
 
 Made by [Derthworks](https://derthworks.com). Free and open source under MIT.

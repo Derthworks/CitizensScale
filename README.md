@@ -6,7 +6,18 @@ Resize [Citizens](https://citizensnpcs.co/) NPCs, from tiny to giant, with one c
 
 <!-- Screenshots go in docs/images/. -->
 
-**[Download on Modrinth](https://modrinth.com/plugin/citizensscale)** · [Docs](https://derthworks.com/plugins/citizensscale/) · [Discord](https://discord.derthworks.com)
+<p align="center">
+  <a href="https://modrinth.com/plugin/citizensscale"><img src="docs/images/badges/modrinth.png" height="56" alt="Download on Modrinth" /></a>
+  <a href="https://discord.derthworks.com"><img src="docs/images/badges/discord-plural.png" height="56" alt="Discord" /></a>
+  <a href="https://derthworks.com/plugins/citizensscale/"><img src="docs/images/badges/website.png" height="56" alt="Docs" /></a>
+</p>
+
+<p align="center">
+  <img src="docs/images/badges/folia.png" height="56" alt="Folia" />
+  <img src="docs/images/badges/paper.png" height="56" alt="Paper" />
+  <img src="docs/images/badges/purpur.png" height="56" alt="Purpur" />
+  <img src="docs/images/badges/spigot.png" height="56" alt="Spigot" />
+</p>
 
 ## Features
 
